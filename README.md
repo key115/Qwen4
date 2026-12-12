@@ -1,5 +1,7 @@
 # Qwen4
 
+[日本語で読む · 図解ガイド](README.ja.md)
+
 <div style="text-align: center">
   <p align="center">
     <a href="https://chat.qwen.ai/">💜 Qwen Studio</a> |
